@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Oldal-1" id="lAXBkHMcBpkKDgib9asP">
+    <mxGraphModel dx="1414" dy="819" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="495" x="166" as="geometry" />
+        </mxCell>
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="495" x="166" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Article" vertex="1">
+          <mxGeometry height="450" width="495" x="166" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;HEADER&lt;/div&gt;&lt;div&gt;H1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="280" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NAV&lt;div&gt;Linkek&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="450" x="175" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Y6VGaRLE0I3fjWFju36_-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="P tagek" vertex="1">
+          <mxGeometry height="30" width="60" x="383.5" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
