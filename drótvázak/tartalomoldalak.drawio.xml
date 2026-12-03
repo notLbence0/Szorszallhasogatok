@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net">
   <diagram name="Oldal-1" id="JBZwPwzoUq3uxMJzwCBq">
-    <mxGraphModel dx="1704" dy="987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2049" dy="1187" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -42,13 +42,19 @@
           <mxGeometry height="30" width="60" x="610" y="190" as="geometry" />
         </mxCell>
         <mxCell id="Fc7J3KxshuHvmpWwC6FZ-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="H2 cím" vertex="1">
-          <mxGeometry height="30" width="60" x="414" y="250" as="geometry" />
+          <mxGeometry height="30" width="60" x="610" y="240" as="geometry" />
         </mxCell>
         <mxCell id="Fc7J3KxshuHvmpWwC6FZ-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="P tagek, magyarázat, indokolás" vertex="1">
           <mxGeometry height="60" width="96" x="400" y="345" as="geometry" />
         </mxCell>
         <mxCell id="Fc7J3KxshuHvmpWwC6FZ-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Példaképek" vertex="1">
-          <mxGeometry height="40" width="60" x="700" y="300" as="geometry" />
+          <mxGeometry height="40" width="60" x="700" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="raH-ra4uN0njQFYhX5G0-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="P tag, megoldások" vertex="1">
+          <mxGeometry height="30" width="60" x="418" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="raH-ra4uN0njQFYhX5G0-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Példaképek" vertex="1">
+          <mxGeometry height="40" width="60" x="700" y="455" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
