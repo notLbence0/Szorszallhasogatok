@@ -43,25 +43,6 @@ body {
     letter-spacing: 1px;
 }
 
-.navi {
-    grid-area: navi;
-    background-color: #2c4f52;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr); /* 4 egyenlő oszlop a menüpontoknak */
-    text-align: center;
-}
-
-.navi a {
-    color: #ffffff;
-    text-decoration: none;
-    padding: 15px 10px;
-    font-weight: 500;
-    transition: background-color 0.3s ease;
-}
-
-.navi a:hover {
-    background-color: #3d6b6e;
-}
 
 .hérosz {
     grid-area: herosz;
@@ -71,26 +52,6 @@ body {
     background-position: center;
 }
 
-.fotartalom {
-    grid-area: fotartalom;
-    padding: 40px 30px;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-}
-
-
-.tartalomdoboz,
-.kontener {
-    background-color: #f9fbfa;
-    border: 1px solid #e1e8e5;
-    border-radius: 8px;
-    padding: 20px;
-    
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-    gap: 15px;
-}
 
 .tartalomdoboz img,
 .kontener img {
@@ -109,7 +70,7 @@ body {
 .tartalomdoboz a,
 .kontener a {
     display: inline-block;
-    justify-self: start; /* Csak akkora legyen a gomb, amekkora a szöveg */
+    justify-self: start;
     background-color: #2c4f52;
     color: #ffffff;
     text-decoration: none;
@@ -132,20 +93,4 @@ body {
     text-align: center;
     padding: 20px;
     font-size: 0.9rem;
-}
-
-@media (max-width: 768px) {
-    .keret {
-        margin: 0;
-        border-radius: 0;
-    }
-
-    .navi {
-        grid-template-columns: repeat(2, 1fr); /* 2x2-es rács mobilon */
-    }
-
-    .fotartalom {
-        grid-template-columns: 1fr; /* Kártyák egymás alá kerülnek */
-        padding: 20px;
-    }
 }
