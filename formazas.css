@@ -18,15 +18,6 @@ body {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-    
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas:
-        "fejlec"
-        "navi"
-        "herosz"
-        "fotartalom"
-        "lablec";
 }
 
 .fejlec {
@@ -93,4 +84,42 @@ body {
     text-align: center;
     padding: 20px;
     font-size: 0.9rem;
+}
+
+.sor {
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.sor:last-child {
+    margin-bottom: 0;
+}
+
+.sor p {
+    float: left;
+    width: 58%;
+    padding-right: 18px;
+    color: #3d4b46;
+}
+
+.sor img {
+    float: right;
+    width: 42%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.oldalsav {
+    float: right;
+    width: 32%;
+    padding: 28px;
+}
+
+.oldalsav img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
 }
